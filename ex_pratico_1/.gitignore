@@ -1,0 +1,21 @@
+# Arquivos e pastas do Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Pastas de build
+bin/
+obj/
+
+# Arquivos de log
+*.log
+
+# Configuração de IDEs
+.vscode/
+.idea/
+
+# Cache do sistema
+[Tt]humbs.db
+[Dd]esktop.ini
